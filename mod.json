@@ -1,0 +1,18 @@
+{
+  "id": "necessaryfixes",
+  "name": "NecessaryFixes",
+  "author": "EndlessSkys",
+  "version": "1.0.0",
+  "description": "Fixes for bugs in the game itself.\n\n- Sleeping keeps vents, pipes and tanks running, so the room does not run out of air\n- A signal that is infinite (NaN) or not a number becomes 0, and can not break rotors or stop a world from loading\n- A huge signal can not make pumps, valves or warp drives run thousands of times too fast\n- Pipe networks never hold more than they can, and never mix two fluids\n- Reduced chances for ships and players to end up inside the ground\n\nEach fix can be switched off in the settings file.\n\nEvery player needs this mod, and so does the server.",
+  "thumbnail": "media/thumbnail.jpg",
+  "images": [],
+  "needs": [],
+  "ai": "ai-assisted",
+  "development": "active",
+  "tags": [
+    "utility",
+    "nan",
+    "game fix",
+    "ground glitch"
+  ]
+}
